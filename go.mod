@@ -1,12 +1,12 @@
 module fsedano.net/act1
 
-go 1.23.1
+go 1.24
 
 require github.com/dapr/go-sdk v1.11.0
 
 require (
 	github.com/dapr/dapr v1.14.0 // indirect
-	github.com/go-chi/chi/v5 v5.1.0 // indirect
+	github.com/go-chi/chi/v5 v5.4.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/kr/pretty v0.3.1 // indirect
 	go.opentelemetry.io/otel v1.27.0 // indirect
